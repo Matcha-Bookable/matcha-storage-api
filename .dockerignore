@@ -1,2 +1,4 @@
 .env
 example.dem
+# key files the build signs in with
+gha-creds-*.json

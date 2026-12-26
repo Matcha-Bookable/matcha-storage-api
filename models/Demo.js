@@ -14,7 +14,7 @@ const demoSchema = new mongoose.Schema({
         type: Number,
         required: true,
         min: 1, // minimum 1 byte
-        max: 100000000 // maximum 100 MB 
+        max: 1000000000 // maximum 1 GB
     },
     storagePath: { type: String, required: true},
     uploadDate: { type: Date, required: true},
